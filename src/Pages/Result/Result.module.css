@@ -1,0 +1,28 @@
+.products_container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  max-width: 1450px;
+  height: 250px;
+  margin: 100px auto 100px auto;
+  gap: 50px;
+  justify-content: center;
+  font-size: x-small;
+}
+.products_container section {
+  margin: 0 auto;
+}
+@media (max-width: 768px) {
+  .products_container {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1.5rem;
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .products_container {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 0.5rem;
+  }
+}

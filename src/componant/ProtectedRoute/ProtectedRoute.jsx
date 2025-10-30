@@ -1,0 +1,19 @@
+import { DataConnect } from "firebase/data-connect";
+import React, { useContext, useEffect } from "react";
+import { useNavigate } from "react-router-dom";
+import { DataContext } from "../DataProvider/DataPovider";
+
+const ProtectedRoute = ({ children, message, redirect }) => {
+  const navigate = useNavigate();
+  const [{ user, dispatch }] = useContext(DataContext);
+
+  useEffect(() => {
+    if (!user) {
+      navigate("/auth", { state: { message, redirect } });
+    }
+  }, [!user]);
+
+  return children;
+};
+
+export default ProtectedRoute;

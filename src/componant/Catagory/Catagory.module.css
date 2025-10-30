@@ -1,0 +1,142 @@
+/* 🌐 Base Styles */
+.category {
+  height: 250px;
+  width: 250px;
+  background-color: white;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  margin: 40px;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.category img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  padding: 10px 15px;
+}
+
+.category a {
+  text-decoration: none;
+  color: rgb(35, 35, 35);
+  display: block;
+}
+
+.category h2,
+.category p {
+  padding: 5px;
+  margin-left: 15px;
+  font-size: small;
+  color: rgb(9, 132, 209);
+}
+
+.category:hover {
+  transform: scale(1.02);
+}
+
+/* 🧩 Container */
+.Category_container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  place-items: center;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* 📱 Responsive Design */
+
+/* Tablets (≤1024px) */
+@media (max-width: 1024px) {
+  .category {
+    width: 90%;
+    height: auto;
+    margin: 20px;
+  }
+  .category img {
+    height: 160px;
+  }
+}
+
+/* Mobile (≤768px) */
+@media (max-width: 768px) {
+  .Category_container {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  .category {
+    width: 100%;
+    margin: 10px 0;
+  }
+  .category img {
+    height: 140px;
+  }
+}
+
+/* Small Mobile (≤480px) */
+@media (max-width: 480px) {
+  .Category_container {
+    grid-template-columns: 1fr;
+  }
+  .category {
+    width: 100%;
+    height: auto;
+    margin: 10px 0;
+  }
+  .category img {
+    height: 120px;
+  }
+  .category h2,
+  .category p {
+    font-size: 14px;
+  }
+}
+/* .category {
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+}
+
+.category:hover {
+  transform: scale(1.02);
+}
+
+.category a {
+  display: block;
+  text-decoration: none;
+  color: #333;
+  position: relative;
+}
+
+.category span {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+}
+
+.category h2 {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.category img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.category p {
+  position: absolute;
+  bottom: 15px;
+  right: 15px;
+  margin: 0;
+  background: #000;
+  color: white;
+  padding: 5px 12px;
+  border-radius: 3px;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+} */
